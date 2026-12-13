@@ -1,0 +1,7 @@
+<strong>ClanGen v0.13.4 Genemod Manual Align</strong>
+- Randomly generated cat genders set closer to realistic rates
+- Adjusted gender transition events processing in favour of Warrior Cats book lore
+
+All the rest, including intersex toms and mollies, genders, pronouns, user interface functionality, save compatibility - is left the same as it is in the Genemod original.
+
+<strong>This is an independent community submod and is not affiliated with or endorsed by the official ClanGen or Genemod developers.</strong>
